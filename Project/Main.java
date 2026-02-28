@@ -9,7 +9,7 @@ public class Main{
             boolean incluidonoPlano = true;
             double notaDoFilme = 8.1;
 
-            double media = 9.8 + 6.3 + 8.0 / 3;
+            double media = (9.8 + 6.3 + 8.0) / 3;
             System.out.print(media);
         }
 }
