@@ -4,7 +4,7 @@ public class Main{
             System.out.println("Esse é o Screen Match");
             System.out.println("Filme: Top Gun: Maverick");
 
-            int ano = 2022; // Variável
+            int anoDeLancamento = 2022; // Variável
 
         }
 }
