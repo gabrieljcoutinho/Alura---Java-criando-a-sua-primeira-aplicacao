@@ -13,7 +13,10 @@ public class Main{
             System.out.print(media);
             String sinopse;
             sinopse = """
+                            Filme Top Gun
                             Filme de aventura com galâ dos anos 80
+                            Muito bom!
+                            Ano de lançamento
                     """;
 
             System.out.print(sinopse);
