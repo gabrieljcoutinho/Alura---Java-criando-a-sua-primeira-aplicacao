@@ -13,5 +13,6 @@ public class Main{
             System.out.print(media);
             String sinopse;
             sinopse = "Filme de aventura com galâ dos anos 80";
+            System.out.print(sinopse);
         }
 }
