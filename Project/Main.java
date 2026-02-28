@@ -17,7 +17,7 @@ public class Main{
                             Filme de aventura com galâ dos anos 80
                             Muito bom!
                             Ano de lançamento
-                    """;
+                    """ + anoDeLancamento;;
 
             System.out.print(sinopse);
         }
