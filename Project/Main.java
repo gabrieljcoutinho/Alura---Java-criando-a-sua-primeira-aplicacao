@@ -8,5 +8,8 @@ public class Main{
             System.out.println("Ano de lançamento do filme é: " +  anoDeLancamento);
             boolean incluidonoPlano = true;
             double notaDoFilme = 8.1;
+
+            double media = 9.8 + 6.3 + 8.0 / 3;
+            System.out.print(media);
         }
 }
