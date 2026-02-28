@@ -9,6 +9,7 @@ public class Main{
             boolean incluidonoPlano = true;
             double notaDoFilme = 8.1;
 
+            //Média calculada pelas 3 notas de Jack, Paula e Suelem
             double media = (9.8 + 6.3 + 8.0) / 3;
             System.out.print(media);
             String sinopse;
