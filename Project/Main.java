@@ -11,5 +11,7 @@ public class Main{
 
             double media = (9.8 + 6.3 + 8.0) / 3;
             System.out.print(media);
+            String sinopse;
+            sinopse = "Filme de aventura com galâ dos anos 80";
         }
 }
