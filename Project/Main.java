@@ -6,5 +6,6 @@ public class Main{
 
             int anoDeLancamento = 2022; // Variável
             System.out.println("Ano de lançamento do filme é: " +  anoDeLancamento);
+            boolean incluidonoPlano = true;
         }
 }
